@@ -1,0 +1,1 @@
+import{Wi as e}from"./index-CuJCkJW8.js";function t(t=!1){let n=e(t);return{loading:n,setLoading:e=>{n.value=e},withLoading:async e=>{n.value=!0;try{return await e()}finally{n.value=!1}}}}function n(t=!0){let n=e(t);return{showSearch:n,toggleSearch:()=>{n.value=!n.value},setShowSearch:e=>{n.value=e}}}export{t as n,n as t};

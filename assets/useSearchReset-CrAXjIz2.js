@@ -1,0 +1,1 @@
+function e(e){let{queryFormRef:t,queryParams:n,pageNumKey:r,pageSizeKey:i,initialPageNum:a=1,initialPageSize:o,resetExtras:s,afterReset:c}=e;return{resetQuery:()=>{t.value?.resetFields(),n?.value&&(r&&(n.value[r]=a),i&&o!==void 0&&(n.value[i]=o)),s?.(),c?.()}}}export{e as t};
