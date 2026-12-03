@@ -1,1 +1,0 @@
-import{D as e,Di as t,E as n,ci as r,pi as i}from"./index-CuJCkJW8.js";var a=i({__name:`index`,setup(i){let a=n(),o=e(),{params:s,query:c}=a,{path:l}=s;return o.replace({path:`/`+l,query:c}),(e,n)=>(t(),r(`div`))}});export{a as default};

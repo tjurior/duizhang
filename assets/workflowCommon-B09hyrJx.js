@@ -1,1 +1,0 @@
-import{f as e,y as t}from"./index-CuJCkJW8.js";var n={routerJump(n){t.closePage(e.currentRoute.value),e.push({path:n.formPath,query:{id:n.businessId,instanceId:n.instanceId,type:n.type,taskId:n.taskId}})}};export{n as t};

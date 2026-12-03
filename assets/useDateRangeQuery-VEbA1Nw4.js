@@ -1,1 +1,0 @@
-import{Wi as e,m as t}from"./index-CuJCkJW8.js";function n(n){let r=e([``,``]);return{dateRange:r,applyDateRange:e=>t(e,r.value,n),resetDateRange:()=>{r.value=[``,``]}}}export{n as t};
